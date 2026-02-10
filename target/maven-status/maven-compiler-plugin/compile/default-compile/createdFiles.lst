@@ -1,0 +1,11 @@
+com\iamneo\ticketbooking\controller\RegisterController.class
+com\iamneo\ticketbooking\util\DBUtil.class
+com\iamneo\ticketbooking\dao\BookingDao.class
+com\iamneo\ticketbooking\controller\LogoutController.class
+com\iamneo\ticketbooking\model\Booking.class
+com\iamneo\ticketbooking\dao\UserDao.class
+com\iamneo\ticketbooking\model\Movie.class
+com\iamneo\ticketbooking\controller\BookingController.class
+com\iamneo\ticketbooking\controller\LoginController.class
+com\iamneo\ticketbooking\dao\MovieDao.class
+com\iamneo\ticketbooking\model\User.class
